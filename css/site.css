@@ -405,6 +405,6 @@ body.t-publications h2::before { top: -.85rem; }
 
 /* ---- Less turquoise (Eric, 2026-12-04: the site reads a bit "AI"): section lines and the top strip near black;
    the At-a-glance boxes and the Publications metric blocks in a neutral grey. Menu tab colours, headings, highlights
-   and link colours unchanged. Previous file: archive/pre_20261204/src/static/css/site.css. ---- */
-:root { --rule: 2px solid #2b2b2b; }
-body[class] { border-top-color: #1f1f1f; --band: #e4e6e8; }
+   and link colours unchanged. Second round (same day): rule #5f8e99, strip #0f4a59. Previous file: archive/pre_20261204/src/static/css/site.css. ---- */
+:root { --rule: 2px solid #5f8e99; }   /* second round, Eric 2026-12-04: lighter than near black, a hint of turquoise */
+body[class] { border-top-color: #0f4a59; --band: #e4e6e8; }   /* top strip: dark, more turquoise */
