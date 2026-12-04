@@ -402,3 +402,9 @@ body.t-publications h2::before { top: -.85rem; }
   .cv-open { display: block; margin-top: 1rem; }
   .cv-open a { display: inline-block; padding: .55rem 1rem; border: 1px solid var(--accent); border-radius: 4px; font-weight: 600; text-decoration: none; }
 }
+
+/* ---- Less turquoise (Eric, 2026-12-04: the site reads a bit "AI"): section lines and the top strip near black;
+   the At-a-glance boxes and the Publications metric blocks in a neutral grey. Menu tab colours, headings, highlights
+   and link colours unchanged. Previous file: archive/pre_20261204/src/static/css/site.css. ---- */
+:root { --rule: 2px solid #2b2b2b; }
+body[class] { border-top-color: #1f1f1f; --band: #e4e6e8; }
